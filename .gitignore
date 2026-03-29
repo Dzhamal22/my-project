@@ -1,0 +1,22 @@
+# Зависимости и библиотеки
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+
+# Конфиденциальные данные (пароли, ключи)
+.env
+*.key
+secrets.json
+
+# Временные файлы систем и редакторов
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Папки сборки
+dist/
+build/
